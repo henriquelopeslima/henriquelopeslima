@@ -35,7 +35,7 @@
 ## Education
 
 - 📖 **Computer Science**\
-📆 2018 - 2023\
+📆 2018 - 2025\
 📍 **Federal University of Ceará** - CE, Brazil
 
 ## Experience
@@ -52,6 +52,8 @@
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=gitlab&logoColor=white"/>
 <img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/rabbitmq-%23FF6600.svg?&style=flat-square&logo=rabbitmq&logoColor=white" />
+<img src="https://img.shields.io/badge/redis-%23DD0031.svg?&style=flat-square&logo=redis&logoColor=white" />
 
 </p>    
 
