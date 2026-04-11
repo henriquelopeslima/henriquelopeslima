@@ -1,12 +1,6 @@
 <h1 align="center">Hello, world!</h1>
 
 <p align="center">
-  <a href="#">
-    <img src="https://github-readme-stats.vercel.app/api?username=henriquelopeslima&show_icons=true&count_private=true&theme=dark" width="350">
-  </a>
-</p>
-
-<p align="center">
   📖 I am a evangelist Christian and Linux!
 </p>
 
@@ -42,7 +36,20 @@
 
 
 - 👨‍💻 **Software Engineer**\
-📆 fev/2024 - moment\
+📆 jan/2026 - current\
+📍 **Bússola Social** - Brazil
+
+<p>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vue.js-35495E?style=flat-squar&logo=vuedotjs&logoColor=4FC08D"/>
+<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=gitlab&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-3498DB?style=flat-square&logo=docker&logoColor=white"/>
+</p>    
+
+- 👨‍💻 **Software Engineer**\
+📆 fev/2024 - fev/2025\
 📍 **Sertão Dev** - Brazil
 
 <p>
@@ -51,7 +58,6 @@
 <img src="https://img.shields.io/badge/Docker-3498DB?style=flat-square&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=gitlab&logoColor=white"/>
-<img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/rabbitmq-%23FF6600.svg?&style=flat-square&logo=rabbitmq&logoColor=white" />
 <img src="https://img.shields.io/badge/redis-%23DD0031.svg?&style=flat-square&logo=redis&logoColor=white" />
 
