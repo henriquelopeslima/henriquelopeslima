@@ -1,30 +1,12 @@
-<h1 align="center">Hello, world!</h1>
+<h1>Hello, world!</h1>
 
-<p align="center">
-  📖 I am a evangelist Christian and Linux!
-</p>
+📖 I am a evangelist Christian and Linux!
 
-<p align="center">
-    <a href="https://github.com/henriquelopeslima">
-        <img src="https://img.shields.io/badge/-Github-000?style=flat-square&logo=Github&logoColor=white&link=https://github.com/henriquelopeslima">
-    </a>
-    <a href="https://www.linkedin.com/in/henrique-lopes-lima/">
-        <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/henriquelopeslima/">
-    </a>
-    <a href="mailto:henriquelopeslima.hll@gmail.com">
-        <img src="https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:henriquelopeslima@gmail.com">
-    </a>
-    <a href="https://medium.com/@henriquelopeslima">
-        <img src="https://img.shields.io/badge/-Medium-134544?style=flat-square&labelColor=134544&logo=medium&logoColor=white&link=https://www.medium.com/@henriquelopeslima">
-    </a>
-    <a href="https://twitter.com/h3nr1qu3l1m4">
-        <imm src="https://img.shields.io/badge/-Twitter-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/h3nr1qu3l1m4">
-    </a>
-    <a href="https://www.instagram.com/henriquelopeslima/">
-        <img src="https://img.shields.io/badge/-Instagram-C13584?style=flat-square&labelColor=C13584&logo=instagram&logoColor=white&link=https://www.instagram.com/henriquelopeslima/">
-    </a>
-</p>
-
+[![GitHub](https://img.shields.io/badge/-Github-000?style=flat-square&logo=Github&logoColor=white&link=https://github.com/henriquelopeslima)](https://github.com/henriquelopeslima)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/henrique-lopes-lima/)](https://www.linkedin.com/in/henrique-lopes-lima/)
+[![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:henriquelopeslima@gmail.com)](mailto:henriquelopeslima.hll@gmail.com)
+[![Twitter](https://img.shields.io/badge/-Twitter-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/h3nr1qu3l1m4)](https://twitter.com/h3nr1qu3l1m4)
+[![Instagram](https://img.shields.io/badge/-Instagram-C13584?style=flat-square&labelColor=C13584&logo=instagram&logoColor=white&link=https://www.instagram.com/henriquelopeslima/)](https://www.instagram.com/henriquelopeslima/)
 
 ## Education
 
@@ -42,10 +24,12 @@
 <p>
 <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
 <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
 <img src="https://img.shields.io/badge/Vue.js-35495E?style=flat-squar&logo=vuedotjs&logoColor=4FC08D"/>
 <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=gitlab&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-3498DB?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/python-%233670A0.svg?style=flat-square&logo=python&logoColor=ffdd54"/>
+<img src="https://img.shields.io/badge/langgraph-%231C3C3C.svg?style=flat-square&logo=langgraph&logoColor=white"/>
+<img src="https://img.shields.io/badge/langchain-%231C3C3C.svg?style=flat-square&logo=langchain&logoColor=white"/>
 </p>    
 
 - 👨‍💻 **Software Engineer**\
@@ -58,9 +42,8 @@
 <img src="https://img.shields.io/badge/Docker-3498DB?style=flat-square&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=gitlab&logoColor=white"/>
-<img src="https://img.shields.io/badge/rabbitmq-%23FF6600.svg?&style=flat-square&logo=rabbitmq&logoColor=white" />
+<img src="https://img.shields.io/badge/rabbitmq-%23FF6600.svg?&style=flat-square&logo=rabbitmq&logoColor=white"/>
 <img src="https://img.shields.io/badge/redis-%23DD0031.svg?&style=flat-square&logo=redis&logoColor=white" />
-
 </p>    
 
 - 👨‍💻 **PHP Developer**\
@@ -73,6 +56,7 @@
 <img src="https://img.shields.io/badge/Docker-3498DB?style=flat-square&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitLab-330F63?style=flat-square&logo=gitlab&logoColor=white"/>
+<img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=flat-square&logo=go&logoColor=white"/>
 </p>    
 
 - 👨‍💻 **PHP Developer**\
